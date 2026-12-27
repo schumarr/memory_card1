@@ -143,3 +143,4 @@ window.setLayout(main_layout)
 next_question()
 window.show()
 app.exec_()
+#готово
